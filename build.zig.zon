@@ -1,0 +1,23 @@
+.{
+    .name = .mbedtls,
+    .version = "4.1.2",
+    .fingerprint = 0x841b00c229915b46,
+    .minimum_zig_version = "0.16.0",
+    .dependencies = .{},
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "LICENSE",
+        "DUSK.md",
+        "include",
+        "library",
+        "tf-psa-crypto/LICENSE",
+        "tf-psa-crypto/include",
+        "tf-psa-crypto/core",
+        "tf-psa-crypto/dispatch",
+        "tf-psa-crypto/drivers/builtin",
+        "tf-psa-crypto/extras",
+        "tf-psa-crypto/platform",
+        "tf-psa-crypto/utilities",
+    },
+}
